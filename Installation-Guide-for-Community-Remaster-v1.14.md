@@ -1,4 +1,4 @@
-* ### Установка на Community Remaster v1.14
+## Установка на Community Remaster v1.14
 
 1. Скачайте [Community Remaster](https://github.com/DeusExMachinaTeam/EM-CommunityPatch/) и распакуйте архив в удобное для вас место, поместите папку `ComRemBuilds` из скачанного [отсюда](https://github.com/zatinu322/stream_builds/releases) архива в папку `mods`.
 2. Запустите `DEM Community Mod Manager 2.0` (`commod.exe`) и придерживайтесь следующего алгоритма:
